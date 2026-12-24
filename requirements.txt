@@ -1,0 +1,2 @@
+# Optional for the color CLI. Required for HTML comparisons and the full test suite.
+Pillow>=13.0.0,<14

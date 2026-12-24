@@ -1,0 +1,71 @@
+{
+  "title": "Make release status readable",
+  "intro": "A label and a distinct shape identify blocked services. All data in this example is fictional.",
+  "screens": [
+    {
+      "label": "Release queue",
+      "before": "before.png",
+      "after": "after.png",
+      "crop": [
+        20,
+        16,
+        1000,
+        330
+      ]
+    }
+  ],
+  "fixes": [
+    {
+      "number": 1,
+      "title": "Tell ready and blocked services apart",
+      "text": "The diamond marks a blocked release. Text labels keep the status clear even in grayscale. Reserve space for the longer label on narrow screens.",
+      "colors": [
+        {
+          "where": "Ready",
+          "before": "#006600",
+          "after": "#0f766e",
+          "measure": "Protan distance from Blocked",
+          "old": 1.1,
+          "new": 11.2,
+          "target": 8
+        },
+        {
+          "where": "Blocked",
+          "before": "#ee0000",
+          "after": "#b45309",
+          "measure": "Contrast on white",
+          "old": "4.53:1",
+          "new": "5.02:1",
+          "target": "4.5:1"
+        }
+      ],
+      "views": [
+        {
+          "label": "Status column",
+          "before": "before.png",
+          "after": "after.png",
+          "crop": [
+            792,
+            105,
+            218,
+            160
+          ],
+          "layout": "small"
+        },
+        {
+          "label": "Status column",
+          "before": "before.png",
+          "after": "after.png",
+          "crop": [
+            792,
+            105,
+            218,
+            160
+          ],
+          "layout": "small",
+          "simulate": "protan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# Local Python environments and test output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Personal settings
+.env
+.env.*
+.claude/
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Never publish a real comparison or its inputs by accident
+*.html
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.json
+reports/
+scratch/
+!examples/before.png
+!examples/after.png
+!examples/comparison.png
+!examples/spec.json
